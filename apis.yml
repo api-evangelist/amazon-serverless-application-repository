@@ -10,7 +10,9 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 accessModel:
   pricing: freemium
   onboarding: self-serve
@@ -21,24 +23,32 @@ accessModel:
   gated_source:
   - onboarding
   label: Freemium · Self-serve signup
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-serverless-application-repository.png
+
 name: Amazon Serverless Application Repository
-description: The AWS Serverless Application Repository enables teams, organizations, and individual developers
-  to find, deploy, and publish serverless applications. It enables you to quickly deploy code samples,
-  components, and complete applications for common use cases such as web and mobile backends, data processing,
-  and IoT applications using AWS SAM templates.
+
+description: The AWS Serverless Application Repository enables teams, organizations, and individual developers to find, deploy, and publish serverless
+  applications. It enables you to quickly deploy code samples, components, and complete applications for common use cases such as web and mobile
+  backends, data processing, and IoT applications using AWS SAM templates.
+
 url: https://aws.amazon.com/serverless/serverlessrepo/
+
 baseURL: https://serverlessrepo.amazonaws.com
+
 kind: company
+
 created: '2026-03-16'
+
 modified: '2026-09-16'
+
 tags:
 - Application Repository
 - Amazon Web Services
@@ -51,92 +61,56 @@ tags_raw:
 - Lambda
 - SAM
 - Serverless
-apis:
-- aid: >-
-    amazon-serverless-application-repository:amazon-serverless-application-repository-applications-api
-  name: Amazon Serverless Application Repository Applications API
-  description: Serverless application management
-  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
-  baseURL: https://serverlessrepo.{region}.amazonaws.com
-  tags:
-  - Application
-  tags_raw:
-  - Applications
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-serverless-application-repository-applications-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
-  - type: JSONSchema
-    url: json-schema/amazon-serverless-application-repository-application-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-serverless-application-repository-version-summary-schema.json
-- aid: >-
-    amazon-serverless-application-repository:amazon-serverless-application-repository-changesets-api
-  name: Amazon Serverless Application Repository Changesets API
-  description: CloudFormation changeset management
-  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
-  baseURL: https://serverlessrepo.{region}.amazonaws.com
-  tags:
-  - Changesets
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-serverless-application-repository-changesets-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
-  - type: JSONSchema
-    url: json-schema/amazon-serverless-application-repository-application-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-serverless-application-repository-version-summary-schema.json
-- aid: >-
-    amazon-serverless-application-repository:amazon-serverless-application-repository-policies-api
-  name: Amazon Serverless Application Repository Policies API
-  description: Application policy management
-  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
-  baseURL: https://serverlessrepo.{region}.amazonaws.com
-  tags:
-  - Policies
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-serverless-application-repository-policies-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
-  - type: JSONSchema
-    url: json-schema/amazon-serverless-application-repository-application-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-serverless-application-repository-version-summary-schema.json
-- aid: >-
-    amazon-serverless-application-repository:amazon-serverless-application-repository-versions-api
-  name: Amazon Serverless Application Repository Versions API
-  description: Application version management
-  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
-  baseURL: https://serverlessrepo.{region}.amazonaws.com
-  tags:
-  - Versions
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-serverless-application-repository-versions-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
-  - type: JSONSchema
-    url: json-schema/amazon-serverless-application-repository-application-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-serverless-application-repository-version-summary-schema.json
-- aid: >-
-    amazon-serverless-application-repository:amazon-serverless-application-repository-operations-api
-  name: >-
-    Amazon Serverless Application Repository Serverless Application Repository Operations API
-  description: >-
-    The Serverless Application Repository Operations API from Amazon Serverless Application Repository
-    — 4 operation(s) for serverless application repository operations.
-  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
-  baseURL: https://serverlessrepo.{region}.amazonaws.com
-  tags:
-  - Serverless Application Repository Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-serverless-application-repository-operations-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
 common:
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/serverlessrepo-quick-start.html
+- type: Spectral
+  url: rules/amazon-serverless-application-repository-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-serverless-application-repository-rules.yml
+- type: Spectral
+  url: rules/amazon-serverless-application-repository-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-serverless-application-repository-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-serverless-application-repository-data-model.yml
+- type: CLI
+  url: cli/amazon-serverless-application-repository-cli.yml
+- type: Conventions
+  url: conventions/amazon-serverless-application-repository-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: ErrorCatalog
+  url: errors/amazon-serverless-application-repository-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-serverless-application-repository-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-serverless-application-repository-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-serverless-application-repository-security.txt
+- type: SecurityTxt
+  url: well-known/amazon-serverless-application-repository-repost-security.txt
+- type: WellKnown
+  url: well-known/amazon-serverless-application-repository-well-known.yml
+- type: Hosts
+  url: hosts/amazon-serverless-application-repository-hosts.yml
+- type: Vendors
+  url: vendors/amazon-serverless-application-repository-vendors.yml
+- type: SDKs
+  url: packages/amazon-serverless-application-repository-packages.yml
+- type: Packages
+  url: packages/amazon-serverless-application-repository-packages.yml
+- type: SignUp
+  url: https://signin.aws.amazon.com/signup?request_type=builderId
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
 - type: Plans
   url: plans/amazon-serverless-application-repository-plans-pricing.yml
 - type: RateLimits
@@ -183,8 +157,6 @@ common:
   name: AWS SAR Update Application Metadata
 - type: Portal
   url: https://aws.amazon.com/serverless/serverlessrepo/
-- type: GettingStarted
-  url: https://aws.amazon.com/serverless/serverlessrepo/getting-started/
 - type: Documentation
   url: https://docs.aws.amazon.com/serverlessrepo/
 - type: APIReference
@@ -193,12 +165,8 @@ common:
   url: https://console.aws.amazon.com/serverlessrepo/
 - type: Signup
   url: https://portal.aws.amazon.com/billing/signup
-- type: Pricing
-  url: https://aws.amazon.com/serverless/serverlessrepo/pricing/
 - type: FAQ
   url: https://aws.amazon.com/serverless/serverlessrepo/faqs/
-- type: Blog
-  url: https://aws.amazon.com/blogs/compute/tag/serverless-application-repository/
 - type: StatusPage
   url: https://health.aws.amazon.com/health/status
 - type: Support
@@ -236,13 +204,11 @@ common:
   - name: License Management
     description: Attach open source licenses to applications using SPDX license identifiers.
   - name: CloudFormation Integration
-    description: Deploy applications through CloudFormation changesets for full infrastructure-as-code
-      support.
+    description: Deploy applications through CloudFormation changesets for full infrastructure-as-code support.
 - type: UseCases
   data:
   - name: Rapid Prototyping
-    description: Quickly deploy serverless application templates for common patterns like APIs, data processing,
-      and IoT.
+    description: Quickly deploy serverless application templates for common patterns like APIs, data processing, and IoT.
   - name: Internal Application Sharing
     description: Share production-ready serverless building blocks across teams within your organization.
   - name: Open Source Distribution
@@ -295,6 +261,98 @@ common:
   url: examples/amazon-serverless-application-repository-version-summary-example.json
 - type: Integrations
   url: https://aws.amazon.com/partners/
+- type: UsageTerms
+  url: terms/amazon-serverless-application-repository-terms-of-service.yml
+- type: Eligibility
+  url: eligibility/amazon-serverless-application-repository-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-serverless-application-repository-ai-preferences.yml
+
+apis:
+- aid: amazon-serverless-application-repository:amazon-serverless-application-repository-applications-api
+  name: Amazon Serverless Application Repository Applications API
+  description: Serverless application management
+  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
+  baseURL: https://serverlessrepo.{region}.amazonaws.com
+  tags:
+  - Application
+  tags_raw:
+  - Applications
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-serverless-application-repository-applications-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-application-schema.json
+- aid: amazon-serverless-application-repository:amazon-serverless-application-repository-changesets-api
+  name: Amazon Serverless Application Repository Changesets API
+  description: CloudFormation changeset management
+  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
+  baseURL: https://serverlessrepo.{region}.amazonaws.com
+  tags:
+  - Changesets
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-serverless-application-repository-changesets-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-application-schema.json
+- aid: amazon-serverless-application-repository:amazon-serverless-application-repository-policies-api
+  name: Amazon Serverless Application Repository Policies API
+  description: Application policy management
+  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
+  baseURL: https://serverlessrepo.{region}.amazonaws.com
+  tags:
+  - Policies
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-serverless-application-repository-policies-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-application-schema.json
+- aid: amazon-serverless-application-repository:amazon-serverless-application-repository-versions-api
+  name: Amazon Serverless Application Repository Versions API
+  description: Application version management
+  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
+  baseURL: https://serverlessrepo.{region}.amazonaws.com
+  tags:
+  - Versions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-serverless-application-repository-versions-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-application-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-version-summary-schema.json
+- aid: amazon-serverless-application-repository:amazon-serverless-application-repository-operations-api
+  name: Amazon Serverless Application Repository Serverless Application Repository Operations API
+  description: The Serverless Application Repository Operations API from Amazon Serverless Application Repository — 4 operation(s) for serverless
+    application repository operations.
+  humanURL: https://docs.aws.amazon.com/serverlessrepo/latest/devguide/appendix-api-reference.html
+  baseURL: https://serverlessrepo.{region}.amazonaws.com
+  tags:
+  - Serverless Application Repository Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-serverless-application-repository-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-create-cloud-formation-template-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-get-cloud-formation-template-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-list-application-dependencies-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-get-cloud-formation-template-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-list-application-dependencies-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-serverless-application-repository-unshare-application-request-schema.json
+
 integrations:
 - name: Partner Programs
 - name: Resources
@@ -304,8 +362,12 @@ integrations:
 - name: AWS Partner Central
 - name: Partner Paths
 - name: co-sell with AWS
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 4
+  pass: local-v6

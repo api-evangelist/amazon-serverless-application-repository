@@ -5,6 +5,9 @@ artifacts:
   agentic-access/amazon-serverless-application-repository-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-serverless-application-repository-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   arazzo/amazon-serverless-application-repository-browse-applications-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
@@ -31,6 +34,15 @@ artifacts:
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
   authentication/amazon-serverless-application-repository-authentication.yml:
     method: derived
+    evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-serverless-application-repository-cli.yml:
+    method: searched
     evidence: declared in the artifact
   collections/amazon-serverless-application-repository-applications-api.opencollection.json:
     method: derived
@@ -62,6 +74,21 @@ artifacts:
   collections/amazon-serverless-application-repository.postman_collection.json:
     method: derived
     evidence: openapi/amazon-serverless-application-repository
+  conformance/amazon-serverless-application-repository-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-serverless-application-repository-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-serverless-application-repository-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-serverless-application-repository-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-serverless-application-repository-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-serverless-application-repository-application-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -80,6 +107,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-serverless-application-repository-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -96,6 +126,24 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-serverless-application-repository-application-summary-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-serverless-application-repository-create-cloud-formation-template-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-serverless-application-repository-get-cloud-formation-template-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-serverless-application-repository-get-cloud-formation-template-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-serverless-application-repository-list-application-dependencies-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-serverless-application-repository-list-application-dependencies-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-serverless-application-repository-unshare-application-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-serverless-application-repository-version-summary-schema.json:
@@ -116,7 +164,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -185,6 +233,18 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-serverless-application-repository-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-serverless-application-repository-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-serverless-application-repository-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-serverless-application-repository-applications-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -200,6 +260,12 @@ artifacts:
   openapi/amazon-serverless-application-repository-versions-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-serverless-application-repository-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-serverless-application-repository-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-serverless-application-repository-plans-pricing.yml:
     method: generated
     evidence: declared in the artifact
@@ -207,9 +273,12 @@ artifacts:
     method: derived
     evidence: openapi/amazon-serverless-application-repository
   rate-limits/amazon-serverless-application-repository-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-serverless-application-repository-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-serverless-application-repository-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-serverless-application-repository-spectral-rules.yml:
@@ -228,8 +297,30 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/serverlessapplicationrepository-2017-09-08.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/serverlessapplicationrepository/service/2017-09-08/serverlessapplicationrepository-2017-09-08.json
+      (sha256 25d745702617, fetched 2026-11-11T21:15:19+00:00)
+  terms/amazon-serverless-application-repository-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-serverless-application-repository-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-serverless-application-repository-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-serverless-application-repository-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-serverless-application-repository-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-serverless-application-repository-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-serverless-application-repository-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-serverless-application-repository-well-known.yml:
     method: unknown
     evidence: no authorship recorded
